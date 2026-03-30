@@ -2,9 +2,9 @@ import { Link } from 'react-router-dom';
 
 export default function Home() {
   return (
-    <main className="pt-20">
+    <main className="pt-28 md:pt-20 overflow-hidden">
       {/* Hero Section */}
-      <section className="mt-[-160px] relative min-h-[921px] flex items-center overflow-hidden">
+      <section className="relative min-h-[600px] md:min-h-[calc(100vh-5rem)] flex items-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img alt="University Campus" className="w-full h-full object-cover opacity-40" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOR_GhejjbQq3tZdt_qFcsYmpaCyCsJf5a14UQkt_DeCoAtckyuJwTwUAVBboBuVE_VlryQeE-VLc6IRHGBhkQtcXgbh1VoxF9eLoWddcIH8BX4qJpN3dcjZDRLvpMDTfm9dA90wI82YSKA_HLOJz0qyr4SuyqsImermmYTJgY50-6KfgGwKQfMeNtbE4yHYqkXeTIxJ5pglqmSTnAhs4VW24GlpZyw7xkojbxzNyTPo72WCMicLKvOSrhbyj46_sWDgNTH73DktY" />
           <div className="absolute inset-0 bg-gradient-to-r from-background via-background/80 to-transparent"></div>
@@ -35,7 +35,7 @@ export default function Home() {
       </section>
 
       {/* Stats Section (Asymmetric) */}
-      <section className="py-24 container mx-auto px-6">
+      <section className="py-12 md:py-24 container mx-auto px-6">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div className="md:col-span-1 glass-panel p-8 rounded-xl border-ghost">
             <div className="text-4xl font-headline font-bold text-secondary-container mb-2">150+</div>
@@ -75,7 +75,7 @@ export default function Home() {
         </div>
         <div className="flex gap-8 overflow-x-auto px-6 pb-12 snap-x no-scrollbar">
           {/* Carousel Item 1 */}
-          <div className="min-w-[400px] aspect-[4/5] relative rounded-xl overflow-hidden snap-center group">
+          <div className="min-w-[280px] md:min-w-[400px] aspect-[4/5] relative rounded-xl overflow-hidden snap-center group">
             <img alt="Jazz Night" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgEBHtntluueEZ0tgJS4BbRZjqNj41i9Fyxl04tweZJ_9NrLkIMFTio_T51iUChC2K9UjuJ93hu8Q0zWkYjUFVqgcUffWnqQ79U74MS-yxW_KLdNvlfBZSnd2zN1R0R-wJbPplmL-OU17AkU4elGTFLUhQCRkEe2Meu25WZqnvMkOkh750UEo7cnubYbNA46-olAR2CLyYZlQDeZh9ms_Diw6bCLkqx1RTwcpPYb2tFR2MQWD76-508fYrp4JOtpcILQr7WTCoYgk" />
             <div className="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent opacity-80"></div>
             <div className="absolute bottom-0 left-0 w-full p-8">
@@ -86,7 +86,7 @@ export default function Home() {
             </div>
           </div>
           {/* Carousel Item 2 */}
-          <div className="min-w-[400px] aspect-[4/5] relative rounded-xl overflow-hidden snap-center group">
+          <div className="min-w-[280px] md:min-w-[400px] aspect-[4/5] relative rounded-xl overflow-hidden snap-center group">
             <img alt="Tech Summit" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuANnZFHRS2e-K4TQ94gBE4ykyjd9NUKXia2YvSxKLRX4tTcntSpcjqJCVzBHPpBJoZ25pc1IFpnCcX9dCainZQrGk05l-Oa9GaXGHodeRbJQu2OurrnftNYeeIIpx57vRJOQY8kIFLp99P4zl72kY153V-wx9m-6g96VqsI5oXz1V1EKmgn6FEO7FHcqfqdLkzxq0r0kwvxYWI-lEbPqfHHSA0GsKOTSOc5gM87iqu6-eO7ouy7x65klyy91VtJjDN0zPbCMmRh9jA" />
             <div className="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent opacity-80"></div>
             <div className="absolute bottom-0 left-0 w-full p-8">
@@ -97,7 +97,7 @@ export default function Home() {
             </div>
           </div>
           {/* Carousel Item 3 */}
-          <div className="min-w-[400px] aspect-[4/5] relative rounded-xl overflow-hidden snap-center group">
+          <div className="min-w-[280px] md:min-w-[400px] aspect-[4/5] relative rounded-xl overflow-hidden snap-center group">
             <img alt="Summer Fest" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrM0OX2JI3xbyaZfXzEIWtR_TyTiqu556yzPujE1geYwSs__I-bPGyMNqoPKlnVOV7cMmwbA5vBT9suEsgyIrgtiIxEL0RcfBInGGCIVgNk2dL1G_LsxRHrLESzAVgUwq6QnXy2_qEOTyn1tAWSnnZObUn2oGl-jYFLT8bez7n1DqA_pzl7wZHHwoT6iBJzRbRnCz44RD5RjfMvxl7zgQRemqJ0iLJApDO58GAgPAx6h67ntOvcO1C4VmeBeVHgT-IxyQH6CxFuZY" />
             <div className="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent opacity-80"></div>
             <div className="absolute bottom-0 left-0 w-full p-8">
@@ -111,7 +111,7 @@ export default function Home() {
       </section>
 
       {/* Upcoming Events Grid (Bento Style) */}
-      <section className="py-24 container mx-auto px-6">
+      <section className="py-12 md:py-24 container mx-auto px-6">
         <h2 className="font-headline text-4xl font-bold text-on-surface mb-12 text-center">Upcoming Events</h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {/* Event Card 1 */}
@@ -206,7 +206,7 @@ export default function Home() {
       </section>
 
       {/* Testimonials */}
-      <section className="py-24 bg-surface-container-low">
+      <section className="py-12 md:py-24 bg-surface-container-low">
         <div className="container mx-auto px-6">
           <div className="text-center max-w-2xl mx-auto mb-16">
             <h2 className="font-headline text-4xl font-bold text-on-surface mb-4">Voice of NeoCol</h2>

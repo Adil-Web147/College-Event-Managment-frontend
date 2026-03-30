@@ -2,9 +2,9 @@ import { Link } from 'react-router-dom';
 
 export default function Events() {
   return (
-    <main className="pt-32 pb-20 px-8 max-w-7xl mx-auto min-h-screen">
+    <main className="pt-32 pb-20 px-4 md:px-8 max-w-7xl mx-auto min-h-screen">
       {/* Hero Section */}
-      <header className="relative mb-12 p-12 rounded-xl overflow-hidden glass-card border-none bg-gradient-to-br from-surface-container-low to-slate-950">
+      <header className="relative mb-12 p-6 md:p-12 rounded-xl overflow-hidden glass-card border-none bg-gradient-to-br from-surface-container-low to-slate-950">
         <div className="absolute inset-0 opacity-10 pointer-events-none" style={{ backgroundImage: "url('https://lh3.googleusercontent.com/aida-public/AB6AXuCK56UpruYM46W3nasAyp9A7TQNpuleb85J82klIKHJCWEdS4sx-5_cy4gdFD1QMjShOqA_cosIqD44xNtaN2xR8iqOOn7NCilKvvm9DNlakFLqLeuGfmXQp4ldtWXjr4XKb3hxXVcWJ7pWblOyHTW0oDH5RRKK4j80uKfStaNY2YIrE5OMWw4_tYJAa-2oUIvG0_I45ZaOOaMpBPfF2x5dZgkuw7GdCc5PihKTTm1QoU5OBUXWzwum1hLtA1ZAnJnn7r6G4hgkxSM')" }}></div>
         <div className="relative z-10 flex flex-col md:flex-row justify-between items-end md:items-center gap-6">
           <div className="max-w-2xl">
@@ -19,9 +19,9 @@ export default function Events() {
       </header>
 
       {/* Filters Bar */}
-      <section className="mb-12 flex flex-wrap items-center justify-between gap-4 p-4 glass-card rounded-lg">
-        <div className="flex flex-wrap items-center gap-4 flex-1">
-          <div className="relative min-w-[200px]">
+      <section className="mb-12 flex flex-wrap items-center justify-between gap-4 p-2 sm:p-4 glass-card rounded-lg">
+        <div className="flex flex-wrap items-center gap-3 sm:gap-4 flex-1">
+          <div className="relative min-w-[140px] flex-1 sm:min-w-[200px]">
             <select className="appearance-none w-full bg-slate-900 border border-slate-800 rounded-lg px-4 py-2 text-sm text-slate-300 focus:ring-1 focus:ring-primary-container focus:border-primary-container outline-none">
               <option>All Categories</option>
               <option>Academic</option>
@@ -32,10 +32,10 @@ export default function Events() {
             </select>
             <span className="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-slate-500 pointer-events-none">expand_more</span>
           </div>
-          <div className="relative min-w-[200px]">
+          <div className="relative min-w-[140px] flex-1 sm:min-w-[200px]">
             <input className="w-full bg-slate-900 border border-slate-800 rounded-lg px-4 py-2 text-sm text-slate-300 focus:ring-1 focus:ring-primary-container focus:border-primary-container outline-none" type="date" />
           </div>
-          <div className="relative flex-1 min-w-[300px]">
+          <div className="relative flex-1 min-w-full sm:min-w-[300px]">
             <span className="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-primary text-lg">search</span>
             <input className="w-full bg-slate-900 border border-slate-800 rounded-lg pl-10 pr-4 py-2 text-sm text-slate-300 focus:ring-1 focus:ring-primary-container focus:border-primary-container outline-none placeholder-slate-600 transition-all" placeholder="Search by event title, speaker or venue..." type="text" />
           </div>

@@ -1,6 +1,6 @@
 export default function CreateEvent() {
   return (
-    <main className="pt-32 pb-24 px-4 md:px-8 max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10">
+    <main className="pt-24 md:pt-32 pb-24 px-4 md:px-8 max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10">
       {/* Sticky Sidebar Progress / Quick Actions */}
       <aside className="lg:col-span-3 space-y-6 hidden lg:block">
         <div className="glass-panel rounded-xl p-6 border-l-4 border-l-primary-container">

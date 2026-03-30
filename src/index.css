@@ -60,50 +60,99 @@
 }
 
 @layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
   body {
     background-color: var(--color-background);
     color: var(--color-on-background);
     font-family: var(--font-body);
+    overflow-x: hidden;
   }
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-in {
+  animation-duration: 300ms;
+  animation-fill-mode: both;
+}
+
+.fade-in {
+  animation-name: fadeIn;
+}
+
+.slide-in-from-top {
+  animation-name: slideDown;
 }
 
 @layer utilities {
   .material-symbols-outlined {
     font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
   }
+
   .glass-panel {
     background: rgba(18, 27, 47, 0.7);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
   }
+
   .glass-card {
     background: rgba(18, 27, 47, 0.7);
     backdrop-filter: blur(12px);
     border: 1px solid rgba(0, 240, 255, 0.1);
   }
-  .text-glow {
+
+  /* .text-glow {
     text-shadow: 0 0 15px rgba(0, 240, 255, 0.4);
-  }
+  } */
   .neo-glow-text {
     text-shadow: 0 0 10px rgba(0, 240, 255, 0.5);
   }
+
   .border-ghost {
     border: 1px solid rgba(132, 148, 149, 0.15);
   }
+
   .neon-glow-primary {
     box-shadow: 0 0 15px rgba(0, 240, 255, 0.3);
   }
+
   .neon-glow-hover:hover {
     box-shadow: 0 0 20px rgba(0, 240, 255, 0.5);
   }
+
   .bg-cyber-grid {
-    background-image: linear-gradient(rgba(0, 240, 255, 0.05) 1px, transparent 1px), 
-                      linear-gradient(90deg, rgba(0, 240, 255, 0.05) 1px, transparent 1px);
+    background-image: linear-gradient(rgba(0, 240, 255, 0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0, 240, 255, 0.05) 1px, transparent 1px);
     background-size: 50px 50px;
   }
+
   .no-scrollbar::-webkit-scrollbar {
     display: none;
   }
+
   .no-scrollbar {
     -ms-overflow-style: none;
     scrollbar-width: none;

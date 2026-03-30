@@ -52,7 +52,7 @@ export default function Dashboard() {
       </aside>
 
       {/* Main Content Canvas */}
-      <main className="pt-28 pb-12 px-8 xl:pr-[22rem] min-h-screen">
+      <main className="pt-24 md:pt-28 pb-12 px-4 md:px-8 xl:pr-[22rem] min-h-screen">
         {/* Hero Welcome */}
         <header className="mb-12">
           <h1 className="text-5xl font-headline font-bold text-on-surface mb-2 tracking-tight">Welcome back, Owner!</h1>
