@@ -21,7 +21,7 @@ export default function Login() {
           <form className="space-y-6">
             {/* Email Field */}
             <div className="space-y-2 group">
-              <label className="block text-xs font-label uppercase tracking-widest text-outline" htmlFor="email">University Email</label>
+              <label className="block text-xs font-label uppercase tracking-widest text-outline" htmlFor="email">College Email</label>
               <div className="relative">
                 <div className="absolute inset-y-0 left-0 flex items-center pl-1 text-primary pointer-events-none">
                   <span className="material-symbols-outlined text-[20px]">alternate_email</span>

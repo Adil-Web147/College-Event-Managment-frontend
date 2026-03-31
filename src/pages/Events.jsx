@@ -5,12 +5,12 @@ export default function Events() {
     <main className="pt-32 pb-20 px-4 md:px-8 max-w-7xl mx-auto min-h-screen">
       {/* Hero Section */}
       <header className="relative mb-12 p-6 md:p-12 rounded-xl overflow-hidden glass-card border-none bg-gradient-to-br from-surface-container-low to-slate-950">
-        <div className="absolute inset-0 opacity-10 pointer-events-none" style={{ backgroundImage: "url('https://lh3.googleusercontent.com/aida-public/AB6AXuCK56UpruYM46W3nasAyp9A7TQNpuleb85J82klIKHJCWEdS4sx-5_cy4gdFD1QMjShOqA_cosIqD44xNtaN2xR8iqOOn7NCilKvvm9DNlakFLqLeuGfmXQp4ldtWXjr4XKb3hxXVcWJ7pWblOyHTW0oDH5RRKK4j80uKfStaNY2YIrE5OMWw4_tYJAa-2oUIvG0_I45ZaOOaMpBPfF2x5dZgkuw7GdCc5PihKTTm1QoU5OBUXWzwum1hLtA1ZAnJnn7r6G4hgkxSM')" }}></div>
+        <div className="absolute inset-0 opacity-10 pointer-events-none" style={{ backgroundImage: "url('/pic1.jpg')" }}></div>
         <div className="relative z-10 flex flex-col md:flex-row justify-between items-end md:items-center gap-6">
           <div className="max-w-2xl">
             <span className="text-secondary-fixed text-xs font-bold tracking-[0.2em] uppercase mb-2 block">Academic Nexus</span>
             <h1 className="text-5xl font-headline font-bold text-primary tracking-tight mb-4">Explore Campus Events</h1>
-            <p className="text-slate-400 font-body text-lg leading-relaxed">Discover the next frontier of student life, from quantum computing seminars to midnight jazz sessions in the historic quad.</p>
+            <p className="text-slate-400 font-body text-lg leading-relaxed">Discover the next frontier of student life, from technical symposiums to cultural fests in our vibrant campus.</p>
           </div>
           <div className="hidden lg:block w-48 h-48 opacity-20 transform rotate-12">
             <span className="material-symbols-outlined text-[12rem] text-primary" style={{ fontVariationSettings: "'wght' 100" }}>hub</span>
@@ -103,13 +103,13 @@ export default function Events() {
             {/* Card 1 */}
             <div className="glass-card group flex flex-col rounded-xl overflow-hidden hover:translate-y-[-4px] transition-all duration-300 border-primary-container/10 hover:border-primary-container/40">
               <div className="h-48 relative overflow-hidden">
-                <img alt="Quantum Computing" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvfeUobp98VDxC_ASA289xmhtn7UkUMBjystf2jWiHfxFLCCAj-H26H1Nx1PAdWuSnfQB5DabmI2mSA0EuR9_sI5nsFWVI7lg5wNtfBOcD-oJNMSjPerdmATrHm8nSmDpkGkePdPdyMch_zRT4fSrXi8CnP_0LMlewZWPWuRuZm2ayfNDyZVH-208MFQeLwsHrUDW0eXmNQaAjHmz6Rq6cbGjM8I4c7Ky_5S_ycEu4_0qNLHt1Qf6GwjkZQsunQigTbE80NHtWPqQ" />
+                <img alt="Science Symposium" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="/pic1.jpg" />
                 <div className="absolute top-4 left-4">
                   <span className="bg-primary-container text-on-primary-container text-[10px] font-bold px-2 py-1 rounded-sm uppercase tracking-tighter">Academic</span>
                 </div>
               </div>
               <div className="p-5 flex-1 flex flex-col">
-                <h3 className="text-lg font-headline font-bold text-white mb-2 leading-tight group-hover:text-primary transition-colors">The Alchemy of Quantum Computing</h3>
+                <h3 className="text-lg font-headline font-bold text-white mb-2 leading-tight group-hover:text-primary transition-colors">National Science Symposium</h3>
                 <div className="space-y-2 mb-6">
                   <div className="flex items-center gap-2 text-slate-400 text-xs">
                     <span className="material-symbols-outlined text-sm">calendar_today</span>
@@ -117,7 +117,7 @@ export default function Events() {
                   </div>
                   <div className="flex items-center gap-2 text-slate-400 text-xs">
                     <span className="material-symbols-outlined text-sm">location_on</span>
-                    <span>Aero-Astro Lab, Hall B</span>
+                    <span>Engineering Block, Hall A</span>
                   </div>
                   <div className="flex items-center gap-2 text-slate-400 text-xs">
                     <span className="material-symbols-outlined text-sm text-primary">groups</span>
@@ -131,13 +131,13 @@ export default function Events() {
             {/* Card 2 */}
             <div className="glass-card group flex flex-col rounded-xl overflow-hidden hover:translate-y-[-4px] transition-all duration-300 border-primary-container/10 hover:border-primary-container/40">
               <div className="h-48 relative overflow-hidden">
-                <img alt="Jazz Night" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKKM-WLXNP1nLLbgtXlqkVJNoQVHFUrYQfaQ2va6VeH5qeRP78fjbxQXEm32RkQ719iLoOACRBJKUq5KtCSBiSCL9CNmZQKipCDlm2TxvF3yJYZUVvZ1HdZFvtisOfhGy08TKYsjYPyOfEVRQ4auNmCl8jpUomtOUwgXyUgn8FEzd2ZUODBnNTn5CGb8nvb_6ycE_3JZ5ftMc2H8gwdPptLZ2bm3M2hFcqiMHkCsX-hgdGdM11dffNeKaaUCnnCtdCmtii4ZU0Jn0" />
+                <img alt="Cultural Night" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="/pic2.jpg" />
                 <div className="absolute top-4 left-4">
                   <span className="bg-primary-container text-on-primary-container text-[10px] font-bold px-2 py-1 rounded-sm uppercase tracking-tighter">Social</span>
                 </div>
               </div>
               <div className="p-5 flex-1 flex flex-col">
-                <h3 className="text-lg font-headline font-bold text-white mb-2 leading-tight group-hover:text-primary transition-colors">Midnight Jazz &amp; Blues</h3>
+                <h3 className="text-lg font-headline font-bold text-white mb-2 leading-tight group-hover:text-primary transition-colors">College Cultural Night</h3>
                 <div className="space-y-2 mb-6">
                   <div className="flex items-center gap-2 text-slate-400 text-xs">
                     <span className="material-symbols-outlined text-sm">calendar_today</span>
@@ -145,7 +145,7 @@ export default function Events() {
                   </div>
                   <div className="flex items-center gap-2 text-slate-400 text-xs">
                     <span className="material-symbols-outlined text-sm">location_on</span>
-                    <span>The Velvet Lounge, Campus East</span>
+                    <span>Main Atrium, Central Campus</span>
                   </div>
                   <div className="flex items-center gap-2 text-slate-400 text-xs">
                     <span className="material-symbols-outlined text-sm text-primary">groups</span>
@@ -159,13 +159,13 @@ export default function Events() {
              {/* Card 3 */}
             <div className="glass-card group flex flex-col rounded-xl overflow-hidden hover:translate-y-[-4px] transition-all duration-300 border-primary-container/10 hover:border-primary-container/40">
               <div className="h-48 relative overflow-hidden">
-                <img alt="Cyber Security" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCsTyoZo4HleezIEI255bvi3fYFlE8XFlCUUbEx0qwCkmVoJAt3Hsuz19CV3FDEs7pJV6oba6PKvU8Xj1Jy7EBhuZ9q3Zg5zgj5Qotn5BqNIhyWs8KPlbFcia0EPWlpsNdMr_BpRC_pp_4NN1VCuYVvTjtLSvZYKlypzbb28NEoGgAKKD3MQCv6-ElcpMQD1oEasa0xuVxNyrjDe4NhE-GQeVhITrFPwgGH6vnMGWXJ84Svk_zmumpzoAFkyQEW-hsIZJvqAshH1E" />
+                <img alt="Workshop" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="/pic1.jpg" />
                 <div className="absolute top-4 left-4">
                   <span className="bg-primary-container text-on-primary-container text-[10px] font-bold px-2 py-1 rounded-sm uppercase tracking-tighter">Workshops</span>
                 </div>
               </div>
               <div className="p-5 flex-1 flex flex-col">
-                <h3 className="text-lg font-headline font-bold text-white mb-2 leading-tight group-hover:text-primary transition-colors">Neural Network Defenses</h3>
+                <h3 className="text-lg font-headline font-bold text-white mb-2 leading-tight group-hover:text-primary transition-colors">VLSI & Robotics Workshop</h3>
                 <div className="space-y-2 mb-6">
                   <div className="flex items-center gap-2 text-slate-400 text-xs">
                     <span className="material-symbols-outlined text-sm">calendar_today</span>
@@ -173,7 +173,7 @@ export default function Events() {
                   </div>
                   <div className="flex items-center gap-2 text-slate-400 text-xs">
                     <span className="material-symbols-outlined text-sm">location_on</span>
-                    <span>Cyber Hub Annex</span>
+                    <span>Innovation Lab Rack</span>
                   </div>
                   <div className="flex items-center gap-2 text-slate-400 text-xs">
                     <span className="material-symbols-outlined text-sm text-primary">groups</span>
@@ -187,13 +187,13 @@ export default function Events() {
              {/* Card 4 */}
             <div className="glass-card group flex flex-col rounded-xl overflow-hidden hover:translate-y-[-4px] transition-all duration-300 border-primary-container/10 hover:border-primary-container/40">
               <div className="h-48 relative overflow-hidden">
-                <img alt="Fine Arts" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8Rk3Du3o_p3Xo0-cH_ZsMaUhdwYhuV5SpUJIHkbubCKJMlUqbyA5VgHyzt-Bw2GgL3vkhkXu2rNyLzOBjIot0g2wpMa2jYFiC-7OzRtOeO4TyHDskeeeVu7qew_Q2StRTHc2zCPbaouYVAX71L4F11JM5iU_7h_OECZZ01mQJyo1cIhQspaBnxpL4Fn-0iAM17hYhjGHaVjDJEHds89h210fOKsookQsvEh6VIawunoupVcLH5rWzdfDVHpcCf82pvyl3Z3iEs1k" />
+                <img alt="Fine Arts" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="/pic2.jpg" />
                 <div className="absolute top-4 left-4">
                   <span className="bg-primary-container text-on-primary-container text-[10px] font-bold px-2 py-1 rounded-sm uppercase tracking-tighter">Arts</span>
                 </div>
               </div>
               <div className="p-5 flex-1 flex flex-col">
-                <h3 className="text-lg font-headline font-bold text-white mb-2 leading-tight group-hover:text-primary transition-colors">Neo-Classical Sculpting</h3>
+                <h3 className="text-lg font-headline font-bold text-white mb-2 leading-tight group-hover:text-primary transition-colors">Fine Arts & Design Expo</h3>
                 <div className="space-y-2 mb-6">
                   <div className="flex items-center gap-2 text-slate-400 text-xs">
                     <span className="material-symbols-outlined text-sm">calendar_today</span>
@@ -201,7 +201,7 @@ export default function Events() {
                   </div>
                   <div className="flex items-center gap-2 text-slate-400 text-xs">
                     <span className="material-symbols-outlined text-sm">location_on</span>
-                    <span>Fine Arts Studio 4</span>
+                    <span>College Arts Studio</span>
                   </div>
                   <div className="flex items-center gap-2 text-slate-400 text-xs">
                     <span className="material-symbols-outlined text-sm text-primary">groups</span>
@@ -215,13 +215,13 @@ export default function Events() {
              {/* Card 5 */}
              <div className="glass-card group flex flex-col rounded-xl overflow-hidden hover:translate-y-[-4px] transition-all duration-300 border-primary-container/10 hover:border-primary-container/40">
               <div className="h-48 relative overflow-hidden">
-                <img alt="Sports" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbR390GmE-yiYmoyuuqECGeMJtKG_MnRaBbzt3dP0pwryQiC_TF2D3UgBZckof7o90kSPBsN3-cjmUz8f74dk9Ck4Nq5_aLbc-jrs_80_ONTynVfc1eQrhGW9Lr_v-4F_XhF36ENgpknl38VaQroI_DCYKUp0VcRjvAH4CJ2NspycXMjdF7wANsrtPC6EhThy_lma7muPOwoZuQDqG5Pix8eoXQczHYsucL1I3Ue1g5fXYoNiW-uMcv3ANGIY0hDqZZmuF-6T9HCc" />
+                <img alt="Sports" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="/pic1.jpg" />
                 <div className="absolute top-4 left-4">
                   <span className="bg-primary-container text-on-primary-container text-[10px] font-bold px-2 py-1 rounded-sm uppercase tracking-tighter">Sports</span>
                 </div>
               </div>
               <div className="p-5 flex-1 flex flex-col">
-                <h3 className="text-lg font-headline font-bold text-white mb-2 leading-tight group-hover:text-primary transition-colors">University Track Finals</h3>
+                <h3 className="text-lg font-headline font-bold text-white mb-2 leading-tight group-hover:text-primary transition-colors">Annual Sports Meet</h3>
                 <div className="space-y-2 mb-6">
                   <div className="flex items-center gap-2 text-slate-400 text-xs">
                     <span className="material-symbols-outlined text-sm">calendar_today</span>
@@ -229,7 +229,7 @@ export default function Events() {
                   </div>
                   <div className="flex items-center gap-2 text-slate-400 text-xs">
                     <span className="material-symbols-outlined text-sm">location_on</span>
-                    <span>Olympic Stadium, West Wing</span>
+                    <span>Main Campus Ground</span>
                   </div>
                   <div className="flex items-center gap-2 text-slate-400 text-xs">
                     <span className="material-symbols-outlined text-sm text-primary">groups</span>
@@ -243,13 +243,13 @@ export default function Events() {
              {/* Card 6 */}
             <div className="glass-card group flex flex-col rounded-xl overflow-hidden hover:translate-y-[-4px] transition-all duration-300 border-primary-container/10 hover:border-primary-container/40">
               <div className="h-48 relative overflow-hidden">
-                <img alt="Seminar" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDszwaZz9RYy3h6NbhNONCyp95rVkMBYc2IFKMBjdiibAiiaY7QuKcMb6vu60rvlJ_tSiMYIhcOuHHrZ_6Eh5pugBvndxAbvGskEayD6Xpm_WsgQiTQzu3FcEIqP10baL84UMOZWpEHYXN9xjtQ186gBmxtJCvB47rAYsimztdGiN6hfGD9tiHO9os-WOFNkG5jxOISKcBgcQcxJnWHWvBYGvjHWfisJ3cc1x9-NNvddS0tmn_aztOvptqxY3lDyt13ZJoLG3ruuEA" />
+                <img alt="Seminar" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="/pic2.jpg" />
                 <div className="absolute top-4 left-4">
                   <span className="bg-primary-container text-on-primary-container text-[10px] font-bold px-2 py-1 rounded-sm uppercase tracking-tighter">Academic</span>
                 </div>
               </div>
               <div className="p-5 flex-1 flex flex-col">
-                <h3 className="text-lg font-headline font-bold text-white mb-2 leading-tight group-hover:text-primary transition-colors">Bio-Ethical Robotics</h3>
+                <h3 className="text-lg font-headline font-bold text-white mb-2 leading-tight group-hover:text-primary transition-colors">Ethics in Technology Seminar</h3>
                 <div className="space-y-2 mb-6">
                   <div className="flex items-center gap-2 text-slate-400 text-xs">
                     <span className="material-symbols-outlined text-sm">calendar_today</span>
@@ -257,7 +257,7 @@ export default function Events() {
                   </div>
                   <div className="flex items-center gap-2 text-slate-400 text-xs">
                     <span className="material-symbols-outlined text-sm">location_on</span>
-                    <span>Medical Science Center</span>
+                    <span>Seminar Hall</span>
                   </div>
                   <div className="flex items-center gap-2 text-slate-400 text-xs">
                     <span className="material-symbols-outlined text-sm text-primary">groups</span>

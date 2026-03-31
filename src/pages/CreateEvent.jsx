@@ -42,8 +42,8 @@ export default function CreateEvent() {
       {/* Form Section */}
       <section className="lg:col-span-9 space-y-8">
         <header>
-          <h1 className="font-headline text-4xl md:text-5xl font-black text-on-surface tracking-tight mb-2">Initiate <span className="text-primary-container">Neo-Event</span></h1>
-          <p className="text-outline text-lg max-w-2xl">Deploy a new experiential node to the NeoCol University network. All events are subject to campus protocol.</p>
+          <h1 className="font-headline text-4xl md:text-5xl font-black text-on-surface tracking-tight mb-2">Initiate <span className="text-primary-container">College Event</span></h1>
+          <p className="text-outline text-lg max-w-2xl">Deploy a new experiential node to the Dr. VRK Women's College network. All events are subject to campus protocol.</p>
         </header>
 
         {/* Step 1: Foundations */}
@@ -56,7 +56,7 @@ export default function CreateEvent() {
           <div className="p-8 space-y-6">
             <div className="space-y-2">
               <label className="font-headline text-xs font-bold uppercase tracking-tighter text-outline-variant">Event Title</label>
-              <input className="w-full bg-surface-container-lowest border-b border-outline/30 focus:border-primary-container focus:outline-none py-3 text-xl font-headline transition-all placeholder:text-outline/30" placeholder="e.g. Quantum Cryptography Symposium 2024" type="text" />
+              <input className="w-full bg-surface-container-lowest border-b border-outline/30 focus:border-primary-container focus:outline-none py-3 text-xl font-headline transition-all placeholder:text-outline/30" placeholder="e.g. National Science Symposium 2026" type="text" />
             </div>
             
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -134,7 +134,7 @@ export default function CreateEvent() {
               </div>
               
               <div className="h-32 rounded-lg overflow-hidden border border-outline-variant/20">
-                <img alt="Campus Map Preview" className="w-full h-full object-cover grayscale brightness-50 contrast-125" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHCGUfbN48L_DBVdVcf8ufof-2obibp-mUYStCkDFbEl-qRAqLAN0TA9YDtHEQx_w4cMplCzxWSMgv6pRZ3qzIeBE9TR5EkwEsnBClK-3l75gi20djIlt0m6peRcSHbP-O1q_fg84iBwU_x6RmjHDOqJsKjJJv0PRONJ9MULqq9ZJcRR3n1fWVQ1BON04spDnxgbhNawnWKoVTw4ikq8RRhaJZuTIHgoh3MP7EEYW8J_ODf3q0G_fggTit45p3eGqFcilyRMLd2O0" />
+                <img alt="Campus Map Preview" className="w-full h-full object-cover grayscale brightness-50 contrast-125" src="/pic1.jpg" />
               </div>
             </div>
           </div>
@@ -163,7 +163,7 @@ export default function CreateEvent() {
                        <div className="space-y-4">
                             <label className="font-headline text-xs font-bold uppercase tracking-tighter text-outline-variant">Preview Module</label>
                             <div className="aspect-video rounded-xl overflow-hidden border border-outline-variant/20 relative">
-                                <img alt="Placeholder for event header" className="w-full h-full object-cover opacity-30" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJtarCKXHoW30KMT7joR3xPN086SE_Zgbhy4OFwDxYD3L9BVlEbU3nLFDx7dOnGHbjaL3mbo7uVqxG629cQ1bcU5OLeNtg6Vfv33tF8J99JVvV5Al5RM4Kq1DYXMIfW7F2Cy1H0V2kfu9dsA-4vPpws0JBBhxwrPmTol8prPw1wRlIGkUMZ0Y90taHqFCLzOX_Iw7PsJ6ZG_jNT_QM6Zokcm8xejMW6yTox5mS6l48PWvTSZvn1lZPmJJ6N1X7zs1neS7yt-rRrg4" />
+                                <img alt="Placeholder for event header" className="w-full h-full object-cover opacity-30" src="/pic2.jpg" />
                                 <div className="absolute inset-0 flex items-center justify-center">
                                     <span className="text-xs text-outline italic">Deployment Image Preview</span>
                                 </div>
@@ -175,7 +175,7 @@ export default function CreateEvent() {
                      <label className="font-headline text-xs font-bold uppercase tracking-tighter text-outline-variant">Search Keywords (Tags)</label>
                      <div className="flex flex-wrap gap-2 p-3 bg-surface-container-lowest border border-outline-variant/20 rounded-lg focus-within:ring-1 focus-within:ring-primary-container">
                         <span className="flex items-center gap-1 px-3 py-1 bg-primary-container/10 text-primary-container text-xs rounded-full border border-primary-container/20">
-                            #QUANTUM <button className="material-symbols-outlined text-[14px]">close</button>
+                            #CULTURAL <button className="material-symbols-outlined text-[14px]">close</button>
                         </span>
                         <span className="flex items-center gap-1 px-3 py-1 bg-primary-container/10 text-primary-container text-xs rounded-full border border-primary-container/20">
                             #TECH-SUMMIT <button className="material-symbols-outlined text-[14px]">close</button>

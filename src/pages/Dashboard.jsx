@@ -6,7 +6,7 @@ export default function Dashboard() {
       {/* Sidebar (Contextual Dashboard Rail) */}
       <aside className="fixed right-0 top-20 h-[calc(100vh-5rem)] w-80 bg-slate-900/40 backdrop-blur-lg border-l border-white/5 shadow-[-10px_0_30px_rgba(0,0,0,0.3)] hidden xl:flex flex-col p-6 gap-8 overflow-y-auto">
         <div className="flex items-center gap-4 p-4 rounded-xl bg-surface-container-low/50">
-          <img alt="Adil's Avatar" className="w-12 h-12 rounded-full border-2 border-secondary-container/50" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFlF6Ey8X57jjTVx2jFFnFjhfRv1glAA_qNt29ODV0x9AhAvxk6irjC3rpTS0A8wpirXWUbzI1iyxsWSYWj64lcz7h-kHjAzPabl-YwHUZ2QEAoaUnVo1bsFRKZTGaN3wetSy4TfiWX23vj9TlEZ5Ocs-4z20KiwsNd1l7GmpuIkbQWctgCXO2L15eH4n8eU9Th1T2-aD4H6vr48wbzWJz_oEIU5nhoRZG9w-JNG5Ax-eqiJRqEBq3QdSMvrLqDj_8Q9gBaLzuixk" />
+          <img alt="Adil's Avatar" className="w-12 h-12 rounded-full border-2 border-secondary-container/50 object-cover" src="/pic1.jpg" />
           <div>
             <h4 className="font-headline font-bold text-on-surface">Owner</h4>
             <p className="text-[10px] font-medium uppercase tracking-[0.2em] text-secondary-fixed-dim">Elite Member</p>
@@ -41,11 +41,11 @@ export default function Dashboard() {
           <div className="space-y-4">
             <div className="p-4 rounded-xl bg-surface-container-lowest/80 border border-white/5">
               <div className="text-[10px] text-cyan-400 font-bold mb-1">TOMORROW • 10:00 AM</div>
-              <div className="text-sm font-headline font-semibold text-on-surface">Neo-Tech Symposium 2024</div>
+              <div className="text-sm font-headline font-semibold text-on-surface">VRK Tech Vision 2026</div>
             </div>
             <div className="p-4 rounded-xl bg-surface-container-lowest/80 border border-white/5">
               <div className="text-[10px] text-slate-400 font-bold mb-1">SEP 12 • 02:00 PM</div>
-              <div className="text-sm font-headline font-semibold text-on-surface">Web3 Development Workshop</div>
+              <div className="text-sm font-headline font-semibold text-on-surface">Design & Creativity Workshop</div>
             </div>
           </div>
         </div>
@@ -113,22 +113,22 @@ export default function Dashboard() {
               {/* Event Card 1 */}
               <div className="glass-panel p-5 rounded-xl border border-white/5 flex gap-6 hover:translate-y-[-4px] transition-transform duration-300 bg-surface-container-low/70">
                 <div className="relative w-32 h-32 flex-shrink-0 rounded-lg overflow-hidden border border-white/10">
-                  <img alt="Tech Event" className="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8HybdaNg0SgffqB0Y8nn-NisgZP8iDrD1X9UodkkX1b6WtQzLd-sKc7cqN1D3l6lhfYsn_CbfaXGx-RKRSKqMxh2pqp35Bx4Ycter0SbDhfrDN6Qmt47Qy88TlypZENnhwIyFinETKsUAUT87weLbTYwdjujMkmwOO52Tg0HxMXgQvvg7GUR9RBzONKlnVj14AlNig3Z6OdGcHCwnifJo0TKJYEnXz1cvRymFAAAN8vBegCY8wEWfgdfgHQPHwu1hV-XxaFbp0yo" />
+                  <img alt="Tech Event" className="w-full h-full object-cover" src="/pic1.jpg" />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 to-transparent"></div>
                   <div className="absolute bottom-2 left-2 text-[10px] font-bold text-cyan-400">MAY 24</div>
                 </div>
                 <div className="flex flex-col justify-between py-1 flex-grow">
                   <div>
-                    <h3 className="text-lg font-headline font-bold text-on-surface leading-tight mb-1">Neo-Tech Symposium 2024</h3>
+                    <h3 className="text-lg font-headline font-bold text-on-surface leading-tight mb-1">VRK Tech Vision 2026</h3>
                     <p className="text-slate-400 text-xs flex items-center gap-1">
                       <span className="material-symbols-outlined text-sm">location_on</span>
-                      Virtual Hub, Meta-Verse
+                      Seminar Hall, College Campus
                     </p>
                   </div>
                   <div className="flex items-center justify-between">
                     <div className="flex -space-x-2">
-                      <img alt="Attending User" className="w-6 h-6 rounded-full border border-slate-900" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCw7aoM70YdceC1xyzSBDZ6PvvPYfLIsoxOwe7zipZP-NSgR86EMKGcVcMEAZt2QbrXcXWroBfwKEEqrsxvWii3NyRmcmA42yozXKbyGhd5G-b_9W9llo4EHsmi4BVFLkANmaa1Gbp1EhxWZbNu6m_54R_ru5YKrRrLTWyePWwPPSN8uvqGkXhRk5bgikmZfo3qt9kgnaUdsR9_6u2NEghp18lo0u2-iG_lneq_AffkZACOjamqRctOR3dqGeejxEN3hmRlU088rdo" />
-                      <img alt="Attending User" className="w-6 h-6 rounded-full border border-slate-900" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzjLqrGtZblgVtftApIkFT6DFIdDQaQu4lqaxhB_BEwzLyRyPGC1JPMY7VEpAQiWgCEkLZawzI5FGM4Sju0N5T6tOqUAWTM8K6dPtI-VE7STcnc9v-U-UvOAWvisHC6qkQNJmD3kl9CLpphCF_7u8UfQeAvpSwGeqqV5_5RvdeTN7QeabglikXZ_vLqdrkt8pstF-nRzjCfO7MEy0BdqDN7Ujcg9wOshRZ9p73mpJeRDNKA5ogryb9NCG5Con4EM0Xte2m_2lcqkc" />
+                      <img alt="Attending User" className="w-6 h-6 rounded-full border border-slate-900 object-cover" src="/pic2.jpg" />
+                      <img alt="Attending User" className="w-6 h-6 rounded-full border border-slate-900 object-cover" src="/pic1.jpg" />
                       <div className="w-6 h-6 rounded-full bg-surface-container-highest border border-slate-900 flex items-center justify-center text-[8px] font-bold text-primary">+42</div>
                     </div>
                     <button className="bg-primary-container/10 text-primary-container px-4 py-1.5 rounded-lg text-xs font-bold border border-primary-container/20 hover:bg-primary-container hover:text-on-primary transition-all uppercase tracking-widest">Manage</button>
@@ -139,21 +139,21 @@ export default function Dashboard() {
               {/* Event Card 2 */}
               <div className="glass-panel p-5 rounded-xl border border-white/5 flex gap-6 hover:translate-y-[-4px] transition-transform duration-300 bg-surface-container-low/70">
                 <div className="relative w-32 h-32 flex-shrink-0 rounded-lg overflow-hidden border border-white/10">
-                  <img alt="Workshop" className="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcyTj6s6eBHqdrgk7-6GirxUEz4umKmFT8buRDwJuzC0JJO1UpDEWubS76mDIyjD3SeERYD2uEIn-PYJdoIIlmXhZ79xyDIKrdJLLNswmhYeEk9m4XqCrfmq9zehcmIwKFJYVJ2gJdrJlxNyXsvyRcDagPNQim0rrwqcinUMgiKwKbHhpTooXatpiUMu1C7TZSiCYFjyJ1hc-DCGNVNRjthSdgn77C7QWyCWu3RSfE63mMM24Or5iAyMiak6Wtbw5aJ9Uj8I-to2g" />
+                  <img alt="Workshop" className="w-full h-full object-cover" src="/pic2.jpg" />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 to-transparent"></div>
                   <div className="absolute bottom-2 left-2 text-[10px] font-bold text-cyan-400">JUN 08</div>
                 </div>
                 <div className="flex flex-col justify-between py-1 flex-grow">
                   <div>
-                    <h3 className="text-lg font-headline font-bold text-on-surface leading-tight mb-1">Web3 Dev Workshop</h3>
+                    <h3 className="text-lg font-headline font-bold text-on-surface leading-tight mb-1">Design & Creativity Workshop</h3>
                     <p className="text-slate-400 text-xs flex items-center gap-1">
                       <span className="material-symbols-outlined text-sm">location_on</span>
-                      San Francisco, CA
+                      Moinabad, Hyderabad
                     </p>
                   </div>
                   <div className="flex items-center justify-between">
                     <div className="flex -space-x-2">
-                      <img alt="Attending User" className="w-6 h-6 rounded-full border border-slate-900" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDL3yuu7ofEu02X0_Chn3mwMu0EJynEQzYVK5Liks6m0MlsPEbC-was0EgGpeeS9YbhpVesNkPlhP8o0kBhiX_diOePL4t6nnsBZT26FTzA_F38qG34ttB_hoSwwfStbjDMudisbTzeGvTDBMiYwQEL0Am_xFFMQJTTFzb-6fi0JgbtXX516puVM50FRdwSA1BZLlmGcvN3YMoMNeGLK5FVNuMZIKT0o-Twd7ggi3Il3x7oOuw6tsPc8muRma3szCt-WAgMDrCl0WQ" />
+                      <img alt="Attending User" className="w-6 h-6 rounded-full border border-slate-900 object-cover" src="/pic1.jpg" />
                       <div className="w-6 h-6 rounded-full bg-surface-container-highest border border-slate-900 flex items-center justify-center text-[8px] font-bold text-primary">+12</div>
                     </div>
                     <button className="bg-primary-container/10 text-primary-container px-4 py-1.5 rounded-lg text-xs font-bold border border-primary-container/20 hover:bg-primary-container hover:text-on-primary transition-all uppercase tracking-widest">Manage</button>
@@ -179,13 +179,13 @@ export default function Dashboard() {
               {/* Hosted Event Card 1 */}
               <div className="bg-surface-container-low/40 p-5 rounded-xl border border-secondary-container/10 flex gap-6 hover:shadow-[0_0_30px_rgba(255,219,60,0.05)] transition-all duration-300">
                 <div className="relative w-32 h-32 flex-shrink-0 rounded-lg overflow-hidden border border-secondary-container/20">
-                  <img alt="Hosted Event" className="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLxIFhfI0V2qeIRp1PrDeYO7GOgjWnPdF9kXJhPTvVOVS626DekU0XxCcAuHDHIa7YLqUoJu3craFIRQwTDz03blqLFnM_3AIS8uDqyUyL5wVJDOM0tbndIfsZxHcb3qrq-DxqhxCBLmwdLtWBvNj50GUZgxwsCAJcxAleoAJwAFH7hGUKF7XkcoZqZp1HbJYWDmWlgpOSHwJeyp8tEP4KyPikB9FnIda3me_e3QBJhkUiW1U3EN6al12nJY3cQEkqJ3-pxTP68uA" />
+                  <img alt="Hosted Event" className="w-full h-full object-cover" src="/pic1.jpg" />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 to-transparent"></div>
                   <div className="absolute top-2 right-2 bg-secondary-container text-on-secondary-container text-[8px] font-bold px-2 py-0.5 rounded-full">ACTIVE</div>
                 </div>
                 <div className="flex flex-col justify-between py-1 flex-grow">
                   <div>
-                    <h3 className="text-lg font-headline font-bold text-on-surface leading-tight mb-1">Deep Dive into AI Ethics</h3>
+                    <h3 className="text-lg font-headline font-bold text-on-surface leading-tight mb-1">Deep Dive into VLSI</h3>
                     <div className="flex gap-4">
                       <p className="text-secondary-fixed-dim text-[10px] font-bold flex items-center gap-1 uppercase tracking-wider">
                         <span className="material-symbols-outlined text-xs">group</span> 124 Enrolled
@@ -205,13 +205,13 @@ export default function Dashboard() {
               {/* Hosted Event Card 2 */}
               <div className="bg-surface-container-low/40 p-5 rounded-xl border border-secondary-container/10 flex gap-6 hover:shadow-[0_0_30px_rgba(255,219,60,0.05)] transition-all duration-300">
                 <div className="relative w-32 h-32 flex-shrink-0 rounded-lg overflow-hidden border border-secondary-container/20">
-                  <img alt="Team Sync" className="w-full h-full object-cover grayscale opacity-60" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBM-cQMlTjG7t6utus-1H6LBeZuJm3gCofQem9gEqZYIKjS_k6BpiOBQ76Oo8BR8son78Icz38hkSGdXZZNr8Y0iLRwprZgfCszQ3kO4OBsTEzOyv6bYAEJ7FjltY35n8IuRRbInGIU7cxej67F6-YPPFsVBdoyvH2O_dxSGBEYpdA-nyAGCUJEjRUDzwxR2xEPCxq_XSxZFLXRgp6jcOWj6dpgYUUs5HrkhPE0IrCfxSlYsuUNviAnlCt-5Gn7ildoxe01wLqtKAQ" />
+                  <img alt="Team Sync" className="w-full h-full object-cover grayscale opacity-60" src="/pic2.jpg" />
                   <div className="absolute inset-0 bg-slate-950/40"></div>
                   <div className="absolute top-2 right-2 bg-slate-500 text-white text-[8px] font-bold px-2 py-0.5 rounded-full">DRAFT</div>
                 </div>
                 <div className="flex flex-col justify-between py-1 flex-grow">
                   <div>
-                    <h3 className="text-lg font-headline font-bold text-slate-500 leading-tight mb-1">Future of Decentralization</h3>
+                    <h3 className="text-lg font-headline font-bold text-slate-500 leading-tight mb-1">Future of Engineering</h3>
                     <p className="text-slate-500 text-[10px] font-bold uppercase tracking-wider">Last Edited: 2 hours ago</p>
                   </div>
                   <div className="flex items-center gap-3">

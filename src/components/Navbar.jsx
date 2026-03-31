@@ -31,7 +31,10 @@ export default function Navbar() {
         <div className="flex justify-between items-center w-full px-6 py-4 max-w-screen-2xl mx-auto h-20">
           {/* Logo */}
           <div className="flex items-center">
-            <Link to="/" className="text-2xl font-bold tracking-tighter text-cyan-400 dark:text-[#00f0ff] uppercase font-headline relative z-[1001]" onClick={() => setIsMenuOpen(false)}>NeoCol Events</Link>
+            <Link to="/" className="flex items-center gap-3 text-2xl font-bold tracking-tighter text-cyan-400 dark:text-[#00f0ff] uppercase font-headline relative z-[1001]" onClick={() => setIsMenuOpen(false)}>
+              <img src="/logo.jpg" alt="Dr. VRK College Logo" className="h-10 w-10 object-contain" />
+              <span>Dr. VRK Women's College</span>
+            </Link>
           </div>
           
           {/* Desktop Nav */}
